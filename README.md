@@ -44,6 +44,7 @@ I focus on clear communication, calm de-escalation, and finding the real root ca
 
 ### Selected Career Highlights
 
+- **Alorica** — *Financial Customer Service Representative* (Jun 2026 – Nov 2026): Handled inbound customer support calls covering billing, account management, and identity verification with accurate case documentation.
 - **Sonora River Minerals LLC & Alien Taste Gems** — *E-Commerce Customer Support & Operations Manager* (May 2020 – Mar 2025): Five continuous years managing real-time live-chat support, claims, returns, fulfillment accuracy, and staff training across Shopify, PayPal, and Square.
 - **Learning A-Z (via Aerotek)** — *Implementation & Customer Support Specialist* (2019–2020, rehired by invitation): Managed B2B school and district onboarding in Salesforce CRM, delivering one-on-one virtual setup and remote training sessions.
 - **Intuit (TurboTax — Seasonal)** — *Supportability Specialist* (Dec 2018 – Apr 2019): Isolated recurring software bugs, built reproducible work orders, and escalated multi-user defects to senior technical and product teams.
