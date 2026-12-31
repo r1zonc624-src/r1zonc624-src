@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="124" viewBox="0 0 1200 124" role="img" aria-label="Career and capability highlights">
+  <g transform="translate(0, 0)">
+    <rect width="282" height="124" rx="12" fill="#FFFFFF" stroke="#DDD5CC" stroke-width="1.25"/>
+    <rect x="1" y="1" width="280" height="3" rx="1.5" fill="#A95B26" opacity="0.75"/>
+    <text x="22" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.8" fill="#5E554D">SUPPORT &amp; OPS</text>
+    <text x="22" y="71" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="19.5" font-weight="700" fill="#1C1917">8+ Years Experience</text>
+    <text x="22" y="99" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#5E554D">Tech support, onboarding &amp; e-commerce</text>
+  </g>
+  <g transform="translate(306, 0)">
+    <rect width="282" height="124" rx="12" fill="#FFFFFF" stroke="#DDD5CC" stroke-width="1.25"/>
+    <rect x="1" y="1" width="280" height="3" rx="1.5" fill="#2D7A52" opacity="0.75"/>
+    <text x="22" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.8" fill="#5E554D">TEAM TURNAROUND</text>
+    <text x="22" y="71" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="19.5" font-weight="700" fill="#1C1917">#17 &#8594; #2 of 22 Leads</text>
+    <text x="22" y="99" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#5E554D">20+ agents · 98.7% CSAT in 4 mos</text>
+  </g>
+  <g transform="translate(612, 0)">
+    <rect width="282" height="124" rx="12" fill="#FFFFFF" stroke="#DDD5CC" stroke-width="1.25"/>
+    <rect x="1" y="1" width="280" height="3" rx="1.5" fill="#A95B26" opacity="0.75"/>
+    <text x="22" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.8" fill="#5E554D">MILITARY SERVICE</text>
+    <text x="22" y="71" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="19.5" font-weight="700" fill="#1C1917">U.S. Navy Veteran</text>
+    <text x="22" y="99" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#5E554D">USS Donald Cook (DDG-75) · NAM</text>
+  </g>
+  <g transform="translate(918, 0)">
+    <rect width="282" height="124" rx="12" fill="#FFFFFF" stroke="#DDD5CC" stroke-width="1.25"/>
+    <rect x="1" y="1" width="280" height="3" rx="1.5" fill="#2D7A52" opacity="0.75"/>
+    <text x="22" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.8" fill="#5E554D">TECHNICAL WORK</text>
+    <text x="22" y="71" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="19.5" font-weight="700" fill="#1C1917">Local-First Builder</text>
+    <text x="22" y="99" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#5E554D">AI-assisted prototyping &amp; QA testing</text>
+  </g>
+</svg>

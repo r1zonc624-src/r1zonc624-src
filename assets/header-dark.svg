@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Steven Curtis — Founder of R1ZONC Digital">
+  <defs>
+    <linearGradient id="bg-dark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0A0908"/>
+      <stop offset="100%" stop-color="#161310"/>
+    </linearGradient>
+    <radialGradient id="glow-copper-dark" cx="86%" cy="14%" r="55%">
+      <stop offset="0%" stop-color="#DF8F58" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#DF8F58" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-sage-dark" cx="8%" cy="88%" r="42%">
+      <stop offset="0%" stop-color="#86B89A" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#86B89A" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid-dark" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#3A3128" opacity="0.55"/>
+    </pattern>
+    <linearGradient id="bar-dark" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#DF8F58"/>
+      <stop offset="55%" stop-color="#DF8F58" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#86B89A" stop-opacity="0.6"/>
+    </linearGradient>
+    <clipPath id="card-clip-dark">
+      <rect x="0.75" y="0.75" width="1198.5" height="298.5" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#card-clip-dark)">
+    <rect width="1200" height="300" fill="url(#bg-dark)"/>
+    <rect width="1200" height="300" fill="url(#grid-dark)"/>
+    <rect width="1200" height="300" fill="url(#glow-copper-dark)"/>
+    <rect width="1200" height="300" fill="url(#glow-sage-dark)"/>
+
+    <!-- Top accent hairline -->
+    <rect x="0" y="0" width="1200" height="4" fill="url(#bar-dark)"/>
+
+    <!-- Subtle right-side geometric motif -->
+    <g transform="translate(940, 26)" opacity="0.22" fill="none" stroke="#DF8F58" stroke-width="1.2">
+      <polygon points="110,12 198,62 198,162 110,212 22,162 22,62"/>
+      <polygon points="110,42 172,78 172,146 110,182 48,146 48,78" stroke="#86B89A"/>
+      <line x1="110" y1="12" x2="110" y2="42"/>
+      <line x1="110" y1="182" x2="110" y2="212"/>
+      <line x1="22" y1="62" x2="48" y2="78"/>
+      <line x1="172" y1="146" x2="198" y2="162"/>
+    </g>
+
+    <!-- Brand mark -->
+    <g transform="translate(56, 54)">
+      <rect width="60" height="60" rx="14" fill="#1B1815" stroke="#DF8F58" stroke-opacity="0.55" stroke-width="1.5"/>
+      <path d="M18 42 V18 H31.5 C36.2 18 39 20.6 39 24.8 C39 28.4 36.8 30.8 33.2 31.4 L40 42 H33.2 L27.3 32.1 H23.6 V42 Z M23.6 27.3 H30.4 C32.3 27.3 33.5 26.3 33.5 24.7 C33.5 23.1 32.3 22.3 30.4 22.3 H23.6 Z" fill="#F5F0EA"/>
+      <rect x="44" y="18" width="4" height="24" rx="2" fill="#DF8F58"/>
+    </g>
+
+    <!-- Brand eyebrow -->
+    <text x="136" y="76" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700" letter-spacing="2.4" fill="#DF8F58">R1ZONC DIGITAL<tspan fill="#86B89A" letter-spacing="0">   •   </tspan><tspan fill="#A69B90" font-weight="500" font-size="12" letter-spacing="1.4">FOUNDER &amp; OPERATOR</tspan></text>
+
+    <!-- Primary name -->
+    <text x="136" y="128" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="50" font-weight="700" letter-spacing="-1" fill="#F5F0EA">Steven Curtis</text>
+
+    <!-- Tagline -->
+    <text x="56" y="182" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="21" font-weight="500" fill="#F5F0EA" opacity="0.92">Customer &amp; Technical Support Specialist  ·  Operations Leader  ·  Local-First Builder</text>
+    <text x="56" y="212" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="15.5" fill="#A69B90">Plain-language troubleshooting, root-cause investigation, team coaching, and practical AI-assisted software.</text>
+
+    <!-- Bottom divider & metadata strip -->
+    <line x1="56" y1="242" x2="1144" y2="242" stroke="#2A241E" stroke-width="1"/>
+    <text x="56" y="272" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" fill="#A69B90">TUCSON, AZ<tspan fill="#DF8F58">   •   </tspan>U.S. NAVY VETERAN<tspan fill="#DF8F58">   •   </tspan>8+ YEARS SUPPORT &amp; OPS<tspan fill="#DF8F58">   •   </tspan>ROOT-CAUSE ANALYSIS</text>
+
+    <!-- Right-side site pill -->
+    <g transform="translate(970, 254)">
+      <rect width="174" height="28" rx="14" fill="#1B1815" stroke="#2A241E" stroke-width="1"/>
+      <circle cx="16" cy="14" r="3.5" fill="#86B89A"/>
+      <text x="29" y="18.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#F5F0EA">r1zonc.com</text>
+    </g>
+  </g>
+
+  <rect x="0.75" y="0.75" width="1198.5" height="298.5" rx="16" fill="none" stroke="#2A241E" stroke-width="1.5"/>
+</svg>
