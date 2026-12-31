@@ -63,7 +63,7 @@
 
     <!-- Bottom divider & metadata strip -->
     <line x1="56" y1="242" x2="1144" y2="242" stroke="#2A241E" stroke-width="1"/>
-    <text x="56" y="272" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" fill="#A69B90">TUCSON, AZ<tspan fill="#DF8F58">   •   </tspan>U.S. NAVY VETERAN<tspan fill="#DF8F58">   •   </tspan>8+ YEARS SUPPORT &amp; OPS<tspan fill="#DF8F58">   •   </tspan>ROOT-CAUSE ANALYSIS</text>
+    <text x="56" y="272" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" fill="#A69B90">TUCSON, AZ<tspan fill="#DF8F58">   •   </tspan>U.S. NAVY VETERAN<tspan fill="#DF8F58">   •   </tspan>10+ YEARS SUPPORT &amp; OPS<tspan fill="#DF8F58">   •   </tspan>ROOT-CAUSE ANALYSIS</text>
 
     <!-- Right-side site pill -->
     <g transform="translate(970, 254)">

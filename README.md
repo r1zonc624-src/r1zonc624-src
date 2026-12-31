@@ -10,7 +10,7 @@
 
 I am **Steven Curtis**, a U.S. Navy veteran, Customer and Technical Support Specialist, and founder of **R1ZONC Digital**, based in Tucson, AZ.
 
-Over the past 8+ years, I have built my career at the intersection of **high-volume customer support, technical troubleshooting, and e-commerce operations** — including 5 continuous years in live-commerce operations and 3.5+ years across regulated financial services, B2B SaaS onboarding, telecommunications, and software defect analysis.
+With **10+ years** of customer service and support experience, I have built my career at the intersection of **high-volume customer support, technical troubleshooting, and e-commerce operations** — including 5 continuous years in live-commerce operations and 3.5+ years across regulated financial services, B2B SaaS onboarding, telecommunications, and software defect analysis.
 
 I focus on clear communication, calm de-escalation, and finding the real root cause of a problem instead of patching over symptoms. Outside of frontline support and team coaching, I use **AI-assisted software development** to design, test, and refine practical local-first desktop and web utilities.
 
