@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg?v=2">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg?v=2">
-  <img alt="Steven Curtis — Founder of R1ZONC Digital" src="./assets/header-dark.svg?v=2" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark-v2.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/header-light-v2.svg">
+  <img alt="Steven Curtis — Founder of R1ZONC Digital" src="./assets/header-dark-v2.svg" width="100%">
 </picture>
 
 <br>
@@ -17,9 +17,9 @@ I focus on clear communication, calm de-escalation, and finding the real root ca
 <br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/snapshot-dark.svg?v=2">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/snapshot-light.svg?v=2">
-  <img alt="Career and capability highlights" src="./assets/snapshot-dark.svg?v=2" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/snapshot-dark-v2.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/snapshot-light-v2.svg">
+  <img alt="Career and capability highlights" src="./assets/snapshot-dark-v2.svg" width="100%">
 </picture>
 
 <br>
